@@ -27,6 +27,6 @@ I gained solid expertise across **e-commerce, content delivery, and AI-driven pr
 ---
 
 ### 📈 Goals  
-Highly motivated to grow into **automated testing** (preferably with **C#**) and continue developing as a **quality assurance professional**.  
+Highly motivated to grow into **automated testing** (preferably with **JS and C#**) and continue developing as a **quality assurance professional**.  
 
 ---
