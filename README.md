@@ -5,7 +5,7 @@
 ---
 
 ### 🚀 About Me  
-Manual QA Engineer with almost **1.5 years of hands-on experience** testing **mobile and web applications**, as well as **APIs**, in international cross-functional teams.  
+Manual QA Engineer with almost **3+ years of hands-on experience** testing **mobile and web applications**, as well as **APIs**, in international cross-functional teams.  
 I gained solid expertise across **e-commerce, content delivery, and AI-driven products**, often working as a **solo QA** in dynamic environments.  
 
 ---
